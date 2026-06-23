@@ -22,7 +22,7 @@ CREATE TABLE tickets (
     tickets_type VARCHAR(50) NOT NULL,
     openningdate DATETIME NOT NULL,
     conclusiondate DATETIME NULL,
-     COLUMN resolution_notice_date DATETIME NULL,
+     resolution_notice_date DATETIME NULL,
      satisfaction_level INT NULL,
      last_user_response DATETIME NULL,
     description TEXT NOT NULL,
